@@ -1,0 +1,8 @@
+{
+  "name": "PLASH LIVE SPEAKING 4.0",
+  "description": "A high-performance conversational AI app using Gemini 2.5 Flash Native Audio for real-time, human-like voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
